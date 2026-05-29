@@ -1,0 +1,6 @@
+.claude
+BUG_REPORT.md
+test_game.py
+test_state.py
+__pycache__/
+*.pyc
